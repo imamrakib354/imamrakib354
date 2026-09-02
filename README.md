@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Imam Hossain Rakib - GitHub Banner" width="100%">
+<img src="./Banner.png" alt="Imam Hossain Rakib - GitHub Banner" width="100%">
 
 </div>
 
