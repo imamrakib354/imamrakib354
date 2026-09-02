@@ -8,7 +8,7 @@
 
 ## 👋 Hi, I'm Imam Hossain Rakib
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Learning+Full-Stack+Development;Building+with+React+%26+TypeScript;Turning+Ideas+Into+Real+Projects;Exploring+Data+Science;Curious+About+Bioinformatics" alt="Typing Animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Learning+Full-Stack+Development;Building+with+React+%26+TypeScript;Turning+Ideas+Into+Real+Projects;Exploring+Data+Science" alt="Typing Animation">
 
 </div>
 
