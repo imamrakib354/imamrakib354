@@ -26,8 +26,7 @@ and TypeScript.
 I enjoy turning what I learn into practical projects, solving
 programming problems, and continuously improving my development skills.
 
-Alongside web development, I'm exploring Data Science and developing
-an interest in Bioinformatics.
+Alongside web development, I'm exploring Data Analytics and Data science.
 
 ### 🌱 Currently Learning
 
@@ -35,7 +34,6 @@ an interest in Bioinformatics.
 - 🌐 Full-Stack Web Development
 - 🧩 Backend Development
 - 📊 Data Analytics & Data Science
-- 🧬 Exploring Bioinformatics
 
 ### 🧭 My Learning Journey
 
